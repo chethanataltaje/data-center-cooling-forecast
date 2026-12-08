@@ -1,0 +1,25 @@
+Ablation Study,Variant,Evaluation Scope,N,AIC,BIC,LogLik,MAE (kW),RMSE (kW),MASE,PICP 80% (%),MPIW 80% (kW),Winkler 80% (kW),Kupiec p-val 80%,PICP 95% (%),MPIW 95% (kW),Winkler 95% (kW),Kupiec p-val 95%,Tau (kW),c_95_high,nu (df)
+1. Exogenous Feature Ablation,SARIMA (No Exog),Full Test Set,1314,30165.59,30199.16,-15077.8,0.721,1.2702,0.1623,75.49,2.017,3.686,0.0001,94.9,4.736,6.193,0.8697,2737.58,1.5635,3.777
+1. Exogenous Feature Ablation,SARIMA (No Exog),High Workload (Q75),250,30165.59,30199.16,-15077.8,0.5882,1.0092,0.1324,76.8,1.719,2.91,0.2145,97.2,4.726,5.674,0.0828,2737.58,1.5635,3.777
+1. Exogenous Feature Ablation,SARIMAX (IT Power only),Full Test Set,1314,30156.96,30197.24,-15072.48,0.7178,1.2667,0.1616,74.96,1.958,3.682,0.0,94.52,4.531,6.115,0.432,2737.58,1.4073,3.766
+1. Exogenous Feature Ablation,SARIMAX (IT Power only),High Workload (Q75),250,30156.96,30197.24,-15072.48,0.5869,1.0085,0.1321,77.6,1.749,2.906,0.3497,96.4,4.277,5.383,0.286,2737.58,1.4073,3.766
+1. Exogenous Feature Ablation,SARIMAX (Ambient Temp only),Full Test Set,1314,30087.39,30127.66,-15037.69,0.7467,1.2699,0.1681,75.11,2.073,3.811,0.0,93.76,4.164,6.078,0.0466,2737.58,1.2083,3.778
+1. Exogenous Feature Ablation,SARIMAX (Ambient Temp only),High Workload (Q75),250,30087.39,30127.66,-15037.69,0.613,1.0066,0.138,75.2,1.765,3.056,0.0649,96.4,4.211,5.199,0.286,2737.58,1.2083,3.778
+1. Exogenous Feature Ablation,SARIMAX (IT Power + Ambient Temp) [Proposed],Full Test Set,1314,30077.61,30124.6,-15031.8,0.7441,1.2643,0.1675,75.57,2.05,3.796,0.0001,93.61,4.128,6.074,0.0261,2737.58,1.2331,3.789
+1. Exogenous Feature Ablation,SARIMAX (IT Power + Ambient Temp) [Proposed],High Workload (Q75),250,30077.61,30124.6,-15031.8,0.6195,1.0136,0.1395,77.6,1.852,3.046,0.3497,96.4,4.365,5.274,0.286,2737.58,1.2331,3.789
+1. Exogenous Feature Ablation,SARIMAX (IT Power + Temp + Humidity),Full Test Set,1314,30079.19,30132.89,-15031.59,0.743,1.2661,0.1673,75.42,2.035,3.81,0.0001,93.61,4.098,6.094,0.0261,2737.58,1.2109,3.758
+1. Exogenous Feature Ablation,SARIMAX (IT Power + Temp + Humidity),High Workload (Q75),250,30079.19,30132.89,-15031.59,0.6179,1.0097,0.1391,76.4,1.791,3.056,0.1635,96.4,4.262,5.215,0.286,2737.58,1.2109,3.758
+2. Innovation Distribution Ablation,"GARCH(1,1)-Gaussian (Uncalibrated)",Full Test Set,1314,21846.73,21866.89,-10920.36,0.7441,1.2643,0.1675,84.17,2.756,4.073,0.0001,93.53,4.215,6.476,0.0192,2737.58,1.0,
+2. Innovation Distribution Ablation,"GARCH(1,1)-Gaussian (Uncalibrated)",High Workload (Q75),250,21846.73,21866.89,-10920.36,0.6195,1.0136,0.1395,85.2,2.399,3.418,0.033,93.2,3.669,5.091,0.2146,2737.58,1.0,
+2. Innovation Distribution Ablation,"GARCH(1,1)-Gaussian (Regime-Calibrated)",Full Test Set,1314,21846.73,21866.89,-10920.36,0.7441,1.2643,0.1675,77.63,2.216,4.034,0.0339,94.75,4.526,6.44,0.6785,2737.58,0.9339,
+2. Innovation Distribution Ablation,"GARCH(1,1)-Gaussian (Regime-Calibrated)",High Workload (Q75),250,21846.73,21866.89,-10920.36,0.6195,1.0136,0.1395,75.2,1.778,3.374,0.0649,92.8,3.427,5.203,0.1331,2737.58,0.9339,
+2. Innovation Distribution Ablation,"GARCH(1,1)-Student-t [Proposed] (Uncalibrated)",Full Test Set,1314,20216.55,20243.43,-10104.27,0.7441,1.2643,0.1675,76.94,2.193,3.775,0.0065,93.38,4.016,6.011,0.01,2737.58,1.0,3.789
+2. Innovation Distribution Ablation,"GARCH(1,1)-Student-t [Proposed] (Uncalibrated)",High Workload (Q75),250,20216.55,20243.43,-10104.27,0.6195,1.0136,0.1395,79.2,1.933,3.035,0.753,94.8,3.539,5.018,0.8853,2737.58,1.0,3.789
+2. Innovation Distribution Ablation,"GARCH(1,1)-Student-t [Proposed] (Regime-Calibrated)",Full Test Set,1314,20216.55,20243.43,-10104.27,0.7441,1.2643,0.1675,75.57,2.05,3.796,0.0001,93.61,4.128,6.074,0.0261,2737.58,1.2331,3.789
+2. Innovation Distribution Ablation,"GARCH(1,1)-Student-t [Proposed] (Regime-Calibrated)",High Workload (Q75),250,20216.55,20243.43,-10104.27,0.6195,1.0136,0.1395,77.6,1.852,3.046,0.3497,96.4,4.365,5.274,0.286,2737.58,1.2331,3.789
+3. Regime Threshold Sensitivity,tau = Q70 (2695.74 kW),High Workload (Q70),386,,,,0.8022,1.4399,0.1806,73.32,2.039,4.269,0.0016,92.23,4.055,6.818,0.0204,2695.74,1.0058,3.789
+3. Regime Threshold Sensitivity,tau = Q70 (2695.74 kW),Full Test Set,1314,,,,0.7441,1.2643,0.1675,75.34,2.041,3.799,0.0,93.53,4.018,6.006,0.0192,2695.74,1.0058,3.789
+3. Regime Threshold Sensitivity,tau = Q75 (2737.58 kW),High Workload (Q75),250,,,,0.6195,1.0136,0.1395,77.6,1.852,3.046,0.3497,96.4,4.365,5.274,0.286,2737.58,1.2331,3.789
+3. Regime Threshold Sensitivity,tau = Q75 (2737.58 kW),Full Test Set,1314,,,,0.7441,1.2643,0.1675,75.57,2.05,3.796,0.0001,93.61,4.128,6.074,0.0261,2737.58,1.2331,3.789
+3. Regime Threshold Sensitivity,tau = Q80 (2796.67 kW),High Workload (Q80),45,,,,0.4422,0.8478,0.0996,80.0,1.05,2.645,1.0,91.11,2.113,5.963,0.2783,2796.67,0.7638,3.789
+3. Regime Threshold Sensitivity,tau = Q80 (2796.67 kW),Full Test Set,1314,,,,0.7441,1.2643,0.1675,75.19,2.034,3.795,0.0,93.46,4.014,6.013,0.014,2796.67,0.7638,3.789

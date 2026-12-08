@@ -8,5 +8,5 @@ scikit-learn
 scipy
 ipykernel
 notebook
-
+lightgbm
 python-docx

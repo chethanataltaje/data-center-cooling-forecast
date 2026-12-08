@@ -1,0 +1,9 @@
+Evaluation Scope,Model,MAE (kW),RMSE (kW),MASE,DM Stat,DM p-value,PICP 80% (%),MPIW 80% (kW),Winkler 80% (kW),Kupiec p-val 80%,PICP 95% (%),MPIW 95% (kW),Winkler 95% (kW),Kupiec p-val 95%,Inference Latency (ms/sample),Parameter Count
+High Workload Stress Regime (N=250),Persistence (y_{t-1}) + Emp. Quantiles,0.6122,1.0941,0.1378,1.497,0.13575884437945124,94.0,3.919,4.873,0.0,100.0,13.233,13.233,0.0,0.0003,4 (Emp. Quantiles)
+High Workload Stress Regime (N=250),Seasonal-Naive (y_{t-24}) + Emp. Quantiles,1.9697,3.796,0.4434,1.73,0.0847892161160563,95.2,13.296,16.921,0.0,99.6,40.637,40.673,0.0,0.0003,4 (Emp. Quantiles)
+High Workload Stress Regime (N=250),SARIMA (Homoskedastic),0.5882,1.0092,0.1324,-0.182,0.8557743060577271,97.6,7.372,7.553,0.0,100.0,11.275,11.275,0.0,1.0156,5 (SARIMA)
+High Workload Stress Regime (N=250),"SARIMA-GARCH(1,1)-t",0.5882,1.0092,0.1324,-0.182,0.8557743060577271,75.6,1.649,2.911,0.0899,93.2,3.023,5.112,0.2146,1.0156,9 (5+4)
+High Workload Stress Regime (N=250),LGBM-QR,0.5768,0.9896,0.1299,-0.443,0.6581550454426939,74.0,1.666,3.179,0.0218,90.8,3.142,5.68,0.0061,0.119,"45,912 (Tree Leaves)"
+High Workload Stress Regime (N=250),LGBM-CQR,0.5768,0.9896,0.1299,-0.443,0.6581550454426939,77.6,1.775,3.156,0.3497,93.6,3.706,5.423,0.3294,0.119,"45,912 (+2 Conformal)"
+High Workload Stress Regime (N=250),"SARIMAX-GARCH(1,1)-t (Uncalibrated)",0.6195,1.0136,0.1395,,,79.2,1.933,3.035,0.753,94.8,3.539,5.018,0.8853,0.3013,11 (7+4)
+High Workload Stress Regime (N=250),"Proposed Calibrated SARIMAX-GARCH(1,1)-t",0.6195,1.0136,0.1395,,,77.6,1.852,3.046,0.3497,96.4,4.365,5.274,0.286,0.3013,11 (+5 Calib.)
